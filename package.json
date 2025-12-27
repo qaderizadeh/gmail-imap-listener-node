@@ -1,0 +1,26 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "A simple Node.js application that connects to Gmail via IMAP and prints the latest email’s subject, text, and date.   This project is intended for testing and learning how to listen for incoming emails without using Google Cloud or Gmail API quotas.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qaderizadeh/gmail-imap-listener-node.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/qaderizadeh/gmail-imap-listener-node/issues"
+  },
+  "homepage": "https://github.com/qaderizadeh/gmail-imap-listener-node#readme",
+  "dependencies": {
+    "imap": "^0.8.19",
+    "mailparser": "^3.9.1",
+    "simple-parser": "^0.0.0"
+  }
+}
